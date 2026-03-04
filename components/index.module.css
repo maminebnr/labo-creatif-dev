@@ -1,0 +1,110 @@
+.containerrequestBtn {
+  display: flex;
+  align-items: center; /* Ensures icon matches text height */
+  align-content: center;
+  justify-content: center;
+  padding-right: 10px;
+  gap: 4px;
+  border-radius: 6px;
+  width: fit-content;
+  border: 2px solid var(--Purple);
+  height: 50px;
+  width: auto;
+}
+.IconContainer i::before,
+.IconContainerbtn i::before {
+  font-size: 1.2rem;
+  color: white;
+}
+.IconContainer {
+  background-color: var(--Purple);
+  padding: 10px;
+  align-items: center;
+  height: 50px;
+  width: 40px;
+  align-content: center;
+  justify-content: center;
+  border-top-left-radius: 4px;
+  border-bottom-left-radius: 4px;
+}
+
+.textContainerbtn {
+  display: flex;
+  flex-direction: column;
+}
+
+.textContainerbtn h3 {
+  font-size: 0.4rem;
+}
+
+.textContainer {
+  display: flex;
+  flex-direction: column;
+  padding: 2px 4px;
+}
+.IconContainerbtn {
+  background-color: var(--Purple);
+  padding: 4px;
+  width: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  border-top-left-radius: 4px;
+  border-bottom-left-radius: 4px;
+}
+
+/* Desktop responsive styles - make buttons more compact */
+@media (min-width: 1024px) {
+  .containerrequestBtn {
+    padding-right: 6px;
+    gap: 2px;
+    height: 45px;
+  }
+
+  .textContainerbtn {
+    padding: 2px 2px;
+  }
+
+  .textContainerbtn h3 {
+    /* font-size: 0.75rem !important; */
+    line-height: 1.1;
+    font-size: 0.7rem;
+  }
+
+  .IconContainerbtn {
+    width: 35px;
+    padding: 2px;
+  }
+
+  .IconContainer {
+    width: 35px;
+    padding: 8px;
+    height: 45px;
+  }
+
+  /* Fix request button text size */
+  /* .textContainer h3 {
+    font-size: 0.75rem !important;
+    line-height: 1.1;
+  } */
+}
+
+/* Mobile responsive styles */
+@media (max-width: 1080px) {
+  .containerrequestBtn {
+    /* width: 100%; */
+    justify-content: flex-start;
+  }
+
+  .textContainerbtn {
+    font-size: 0.6rem;
+  }
+
+  .textContainerbtn h3,
+  .textContainer h3 {
+    font-size: 0.4rem !important;
+    line-height: 0.9;
+  }
+}

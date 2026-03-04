@@ -1,0 +1,28 @@
+/* Navbar responsive styles for 1080px breakpoint */
+@media (min-width: 1081px) {
+  .desktop-menu {
+    display: flex !important;
+  }
+
+  .mobile-toggle {
+    display: none !important;
+  }
+
+  .mobile-menu {
+    display: none !important;
+  }
+}
+
+@media (max-width: 1093px) {
+  .desktop-menu {
+    display: none !important;
+  }
+
+  .mobile-toggle {
+    display: flex !important;
+  }
+
+  .mobile-menu {
+    display: block !important;
+  }
+}

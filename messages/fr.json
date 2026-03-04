@@ -1,0 +1,366 @@
+{
+  "NavbarLinks": {
+    "home": "Accueil",
+    "homeTitle": "Labo Creatif",
+    "about": "À propos",
+    "aboutTitle": "Page d'à propos",
+    "profile": "Profil",
+    "profileTitle": "Page de profil"
+  },
+  "HomePage": {
+    "title": "Page d'atterrissage",
+    "headerSection": {
+      "grandTitle": "AGENCE DE DESIGN ET MARKETING FULL SERVICE",
+      "subtitle": "Nous aidons les marques à s'élever et dépasser le plateau",
+      "contactButton": "TÉLÉCHARGER CATALOGUE",
+      "emailSubject": "Demande de Catalogue - Labo Créatif"
+    },
+    "expertise": {
+      "title": "NOTRE EXPERTISE & PORTFOLIO",
+      "tagline": "Transformer les idées en réalité en combinant créativité, stratégie et expertise",
+      "services": [
+        {
+          "title": "BRANDING & DESIGN",
+          "description": "Solutions complètes d'identité de marque du logo aux directives. Positionnement stratégique et narration visuelle. Graphiques professionnels qui vous démarquent.",
+          "portfolio": [
+            {
+              "id": "branding-1",
+              "title": "Identité de Marque Complète",
+              "description": "Pack complet d'identité de marque avec design de logo et guide de style"
+            },
+            {
+              "id": "branding-2",
+              "title": "Logo & Système Visuel",
+              "description": "Design de logo distinctif avec système visuel complet"
+            },
+            {
+              "id": "branding-3",
+              "title": "Refonte d'Identité",
+              "description": "Projet de refonte complet pour identité de marque moderne"
+            },
+            {
+              "id": "branding-4",
+              "title": "Design d'Emballage",
+              "description": "Designs d'emballage accrocheurs qui se démarquent sur les étagères"
+            }
+          ]
+        },
+        {
+          "title": "MARKETING DIGITAL",
+          "description": "Stratégie médias sociaux et création de contenu. Construction de communauté et gestion d'engagement. Campagnes ciblées avec résultats mesurables.",
+          "portfolio": [
+            {
+              "id": "marketing-1",
+              "title": "Campagne Médias Sociaux",
+              "description": "Stratégie médias sociaux avec création de contenu et gestion de communauté"
+            },
+            {
+              "id": "marketing-2",
+              "title": "Croissance E-commerce",
+              "description": "Stratégie marketing digitale avec SEO et optimisation de conversion"
+            },
+            {
+              "id": "marketing-3",
+              "title": "Marketing de Contenu",
+              "description": "Stratégie marketing de contenu avec articles de blog et contenu médias sociaux"
+            },
+            {
+              "id": "marketing-4",
+              "title": "Campagne Influenceurs",
+              "description": "Campagne marketing influenceurs réussie avec micro et macro influenceurs"
+            }
+          ]
+        },
+        {
+          "title": "CADEAUX ENTREPRISE",
+          "description": "Articles promotionnels et marchandises personnalisés. Solutions uniques pour relations d'affaires. Produits de qualité reflétant votre marque.",
+          "portfolio": [
+            {
+              "id": "gifts-1",
+              "title": "STYLO PUBLICITAIRE",
+              "reference": "R111",
+              "description": "Article publicitaire personnalisable",
+              "images": [
+                { "id": "pen-1", "url": "", "alt": "Stylos publicitaires" },
+                { "id": "pen-2", "url": "", "alt": "Variété de stylos personnalisés" },
+                { "id": "pen-3", "url": "", "alt": "Stylos de marque" }
+              ]
+            },
+            {
+              "id": "gifts-2",
+              "title": "COFFRETS NOTEBOOK",
+              "reference": "R61",
+              "description": "Cadeaux d'affaires personnalisés",
+              "images": [
+                { "id": "notebook-1", "url": "", "alt": "Coffrets notebooks" },
+                { "id": "notebook-2", "url": "", "alt": "Carnets d'entreprise" },
+                { "id": "notebook-3", "url": "", "alt": "Notebooks de marque" }
+              ]
+            },
+            {
+              "id": "gifts-3",
+              "title": "MUG ISOTHERME PUBLICITAIRE",
+              "reference": "R142",
+              "description": "Article isotherme personnalisable",
+              "images": [
+                { "id": "mug-1", "url": "", "alt": "Mugs isothermes" },
+                { "id": "mug-2", "url": "", "alt": "Mugs publicitaires" },
+                { "id": "mug-3", "url": "", "alt": "Mugs de marque" }
+              ]
+            },
+            {
+              "id": "gifts-4",
+              "title": "TEXTILE PUBLICITAIRE",
+              "reference": "R295",
+              "description": "Vêtements publicitaires personnalisés",
+              "images": [
+                { "id": "textile-1", "url": "", "alt": "Vêtements publicitaires" },
+                { "id": "textile-2", "url": "", "alt": "Textiles de marque" },
+                { "id": "textile-3", "url": "", "alt": "Textiles d'entreprise" }
+              ]
+            },
+            {
+              "id": "gifts-5",
+              "title": "COFFRETS CADEAUX",
+              "reference": "R34",
+              "description": "Coffrets cadeaux d'entreprise",
+              "images": [
+                { "id": "giftbox-1", "url": "", "alt": "Coffrets cadeaux" },
+                { "id": "giftbox-2", "url": "", "alt": "Coffrets cadeaux d'entreprise" },
+                { "id": "giftbox-3", "url": "", "alt": "Coffrets cadeaux premium" }
+              ]
+            },
+            {
+              "id": "gifts-6",
+              "title": "CASQUETTE PUBLICITAIRE",
+              "reference": "R296",
+              "description": "Casquettes personnalisées",
+              "images": [
+                { "id": "cap-1", "url": "", "alt": "Casquettes publicitaires" },
+                { "id": "cap-2", "url": "", "alt": "Casquettes de marque" },
+                { "id": "cap-3", "url": "", "alt": "Casquettes personnalisées" }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "PRODUCTION VISUELLE",
+          "description": "Photographie professionnelle et production vidéo. Prises de vues produits et contenu promotionnel. Visuels haute qualité pour besoins marketing.",
+          "portfolio": [
+            {
+              "id": "media-1",
+              "title": "Photographie Produit",
+              "description": "Photographie produit professionnelle pour boutiques en ligne"
+            },
+            {
+              "id": "media-2",
+              "title": "Vidéo Corporate",
+              "description": "Vidéos promotionnelles corporate mettant en valeur valeurs d'entreprise"
+            },
+            {
+              "id": "media-3",
+              "title": "Contenu Médias Sociaux",
+              "description": "Création de contenu pour médias sociaux incluant photographie et vidéo"
+            },
+            {
+              "id": "media-4",
+              "title": "Couverture Événement",
+              "description": "Couverture complète événement avec photographie et vidéos highlights"
+            }
+          ]
+        },
+        {
+          "title": "SERVICE D'IMPRESSION",
+          "description": "Impression haute qualité pour tous matériaux. Emballage personnalisé et production marketing. Délais rapides avec attention aux détails.",
+          "portfolio": [
+            {
+              "id": "printing-1",
+              "title": "Cartes de Visite & Papeterie",
+              "description": "Cartes de visite et papeterie premium avec finitions spéciales"
+            },
+            {
+              "id": "printing-2",
+              "title": "Brochures Marketing",
+              "description": "Brochures et flyers marketing haute qualité"
+            },
+            {
+              "id": "printing-3",
+              "title": "Emballage Personnalisé",
+              "description": "Solutions d'emballage personnalisées avec impression premium"
+            },
+            {
+              "id": "printing-4",
+              "title": "Impression Grand Format",
+              "description": "Impression grand format pour bannières et displays magasin"
+            }
+          ]
+        },
+        {
+          "title": "WEB DESIGN & SEO",
+          "description": "Sites web modernes qui convertissent les visiteurs. SEO pour booster votre visibilité en ligne. Designs conviviaux pour présence digitale.",
+          "portfolio": [
+            {
+              "id": "web-1",
+              "title": "Site Web E-commerce",
+              "description": "Site web e-commerce moderne avec expérience shopping fluide"
+            },
+            {
+              "id": "web-2",
+              "title": "Site Web Corporate",
+              "description": "Site web corporate professionnel avec design responsive"
+            },
+            {
+              "id": "web-3",
+              "title": "Optimisation SEO",
+              "description": "Stratégie SEO complète avec recherche mots-clés et optimisation"
+            },
+            {
+              "id": "web-4",
+              "title": "Design App Mobile",
+              "description": "Design app mobile convivial avec interface intuitive"
+            }
+          ]
+        }
+      ],
+      "quoteButton": "OBTENEZ UNE CONSULTATION GRATUITE",
+      "viewPortfolio": "Voir Portfolio →"
+    },
+    "successStories": {
+      "title": "NOS HISTOIRES DE SUCCÈS",
+      "testimonialTitle": "CE QUE NOS CLIENTS DISENT DE NOUS",
+      "testimonials": [
+        {
+          "clientNumber": "Centre de formation professionnelle Nejma",
+          "name": "Mr Khairi Najma - Gérant",
+          "text": "Je suis vraiment satisfait du service ! Une agence sérieuse, réactive et pleine de bonnes idées. En plus, l’équipe est d’une gentillesse exceptionnelle sur tt Medine  . Merci pour votre professionnalisme ! 🙏",
+          "rating": "★★★★★"
+        }
+      ]
+    },
+    "statistics": {
+      "projectsCompleted": "PROJETS TERMINÉS",
+      "satisfiedClients": "CLIENTS SATISFAITS",
+      "sleeplessNights": "NUITS BLANCHES"
+    },
+    "whyChooseUs": {
+      "title": "POURQUOI NOUS CHOISIR ?",
+      "subtitle": "Découvrez les avantages de travailler avec Labo Créatif",
+      "benefits": [
+        {
+          "title": "PARTENARIAT STRATÉGIQUE",
+          "description": "Nous ne faisons pas qu'exécuter, nous stratégisons. Chaque projet commence par comprendre vos objectifs et se termine par des résultats mesurables."
+        },
+        {
+          "title": "SOLUTIONS COMPLÈTES",
+          "description": "Du branding au marketing digital, de l'impression au web design - nous offrons tous les services sous un même toit pour votre commodité."
+        },
+        {
+          "title": "EXCELLENCE CRÉATIVE",
+          "description": "Notre équipe combine créativité et expertise pour offrir des solutions innovantes qui font ressortir votre marque de la concurrence."
+        },
+        {
+          "title": "EXPÉRIENCE PROUVÉE",
+          "description": "Avec des centaines de projets terminés et des clients satisfaits, nous apportons expérience et fiabilité à chaque collaboration."
+        },
+        {
+          "title": "SERVICE PERSONNALISÉ",
+          "description": "Chaque client est unique. Nous adaptons notre approche à vos besoins spécifiques, garantissant une expérience personnalisée."
+        },
+        {
+          "title": "PRIX COMPÉTITIFS",
+          "description": "Services de haute qualité à des prix compétitifs. Nous offrons de la valeur sans compromettre la qualité ou le service."
+        }
+      ]
+    },
+    "catalogs": {
+      "title": "TÉLÉCHARGER NOS CATALOGUES",
+      "subtitle": "Explorez notre gamme complète de services et produits",
+      "items": [
+        {
+          "title": "CATALOGUE SERVICES",
+          "description": "Découvrez notre gamme complète de services de design et marketing",
+          "button": "Télécharger Catalogue"
+        },
+        {
+          "title": "CATALOGUE PORTFOLIO",
+          "description": "Consultez nos travaux récents et histoires de succès clients",
+          "button": "Télécharger Portfolio"
+        },
+        {
+          "title": "CATALOGUE PRODUITS",
+          "description": "Parcourez nos produits promotionnels et cadeaux d'entreprise",
+          "button": "Télécharger Catalogue"
+        }
+      ]
+    },
+    "footer": {
+      "title": "ENTREZ EN CONTACT AVEC NOUS !",
+      "address": {
+        "title": "ADRESSE",
+        "line1": "66 Av. Jean Jaurès",
+        "line2": "1001 Tunis, Tunisie"
+      },
+      "phone": {
+        "title": "TÉLÉPHONE",
+        "line1": "(00216) 98 616 797",
+        "line2": "(00216) 98 616 784"
+      },
+      "email": {
+        "title": "EMAIL",
+        "line1": "sheimakhaznadar@labo-creatif.com",
+        "line2": "medinekharrat@labo-creatif.com"
+      },
+      "workingHours": "Lundi - Vendredi : 09H00 - 17H00",
+      "menu": {
+        "title": "MENU",
+        "links": [
+          { "label": "Accueil", "path": "/" },
+          { "label": "À propos", "path": "/about" }
+        ]
+      },
+      "services": {
+        "title": "NOS SERVICES",
+        "links": [
+          { "label": "Branding & Design", "path": "/#branding" },
+          { "label": "Marketing Digital", "path": "/#marketing" },
+          { "label": "Cadeaux Entreprise", "path": "/#gifts" },
+          { "label": "Production Visuelle", "path": "/#production" },
+          { "label": "Service d'Impression", "path": "/#printing" },
+          { "label": "Web Design & SEO", "path": "/#web" }
+        ]
+      },
+      "newsletter": {
+        "title": "NEWSLETTER",
+        "description": "Inscrivez-vous pour recevoir nos actualités et catalogues produits",
+        "placeholder": "Entrez votre email",
+        "button": "S'abonner",
+        "success": "Merci de vous être abonné !"
+      },
+      "contactForm": {
+        "title": "CONTACTEZ-NOUS",
+        "name": "Nom",
+        "email": "Email",
+        "phone": "Téléphone",
+        "message": "Message",
+        "send": "Envoyer Message",
+        "sending": "Envoi en cours...",
+        "success": "Votre message a été envoyé. Merci !",
+        "error": "Une erreur s'est produite. Veuillez réessayer."
+      },
+      "copyright": "© Copyright LABO CRÉATIF. Tous droits réservés 2025"
+    }
+  },
+  "AboutPage": {
+    "title": "À propos"
+  },
+  "ProfilePage": {
+    "title": "Profil"
+  },
+  "Request": {
+    "title": "DEMANDER UNE CONSULTATION"
+  },
+  "PortfolioModal": {
+    "getQuote": "Obtenir un Devis pour",
+    "comingSoon": "Éléments de portfolio à venir..."
+  }
+}
